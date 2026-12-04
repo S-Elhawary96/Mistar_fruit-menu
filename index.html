@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مستر فروت | المنيو</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffdf8;--card:#fff;--ink:#241f4f;--mut:#6b6788;--red:#c4262e;--navy:#2c2a80;--yel:#f4b315;--grn:#3a8b3d;--ln:#efe3d6;--chip:#fdeaea;--on:#fff;--yon:#2a1f00;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17141c;--card:#231f2b;--ink:#f6f1ee;--mut:#b7b1bf;--red:#ff6b70;--navy:#a9adff;--yel:#f4b315;--grn:#6fcf73;--ln:#3a3344;--chip:#3b2429;--on:#17141c;--yon:#2a1f00}}
+:root[data-theme="dark"]{--bg:#17141c;--card:#231f2b;--ink:#f6f1ee;--mut:#b7b1bf;--red:#ff6b70;--navy:#a9adff;--yel:#f4b315;--grn:#6fcf73;--ln:#3a3344;--chip:#3b2429;--on:#17141c;--yon:#2a1f00}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,sans-serif;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+main{max-width:560px;margin:0 auto;padding:0 14px 30px}
+.hero{text-align:center;padding:30px 10px 18px}
+.hero h1{margin:0;font-size:2.4rem;font-weight:800;color:var(--red)}
+.hero p{margin:0;color:var(--navy);font-weight:600}
+.hero small{color:var(--mut)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cat{border:0;border-radius:20px;padding:22px 10px;font:inherit;font-weight:800;font-size:1.15rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;min-height:150px;justify-content:center;color:var(--on)}
+.cat span{font-size:2.4rem;line-height:1}
+.c0{background:var(--red)}.c1{background:var(--navy)}.c2{background:var(--grn)}.c3{background:var(--yel);color:var(--yon)}
+.cat:focus-visible,.bar button:focus-visible,summary:focus-visible,.tl:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.tl{display:block;width:100%;margin-top:14px;font:inherit;font-weight:800;font-size:1.05rem;padding:14px;border-radius:16px;border:2px solid var(--red);background:none;color:var(--red);cursor:pointer}
+.addr{text-align:center;color:var(--mut);font-size:.9rem;margin-top:16px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:3px solid var(--k)}
+.bar button{font:inherit;font-weight:600;border:0;background:var(--k);color:var(--kc);border-radius:10px;padding:7px 13px;cursor:pointer}
+.bar h2{margin:0;font-size:1.3rem;color:var(--k)}
+.view{padding-top:12px}
+details{background:var(--card);border:1.5px solid var(--ln);border-radius:14px;margin-bottom:10px;overflow:hidden}
+details[open]{border-color:var(--k)}
+summary{cursor:pointer;list-style:none;padding:13px 16px;font-weight:800;color:var(--ink);display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;color:var(--k)}
+details[open] summary::after{content:"−"}
+.note{margin:0;padding:0 16px 8px;color:var(--mut);font-size:.85rem}
+.leg{display:flex;justify-content:flex-end;gap:6px;padding:0 16px 4px;font-size:.78rem;color:var(--mut)}
+.leg span{width:46px;text-align:center}
+.it{display:flex;align-items:center;gap:10px;padding:9px 16px;border-top:1px solid var(--ln)}
+.it div{flex:1}.it b{font-weight:600}
+.it small{display:block;color:var(--mut);font-size:.8rem}
+.p{display:flex;gap:6px}
+.p i{font-style:normal;font-weight:800;min-width:46px;text-align:center;background:var(--chip);color:var(--red);border-radius:8px;padding:3px 0}
+dialog{border:0;border-radius:20px;padding:20px;width:min(92vw,360px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog h3{margin:0 0 12px;color:var(--red)}
+dialog a,dialog button{display:block;width:100%;text-align:center;text-decoration:none;font:inherit;font-weight:600;padding:12px;margin-top:8px;border-radius:12px;border:0;background:var(--navy);color:var(--on);cursor:pointer}
+dialog button{background:none;color:var(--mut)}
+</style>
+</head>
+<body>
+<main id="m"></main>
+<dialog id="dl"><h3>تواصل معنا</h3>
+<a href="tel:01153825023">📞 اتصل بنا (1)</a><a href="tel:01115204251">📞 اتصل بنا (2)</a><a href="tel:01113270151">📞 اتصل بنا (3)</a>
+<p style="color:var(--mut);font-size:.85rem;margin:12px 0 0;text-align:center">لدينا عبوات كبيرة من جميع العصائر والكوكتيلات<br>أسعار خاصة للكافيهات والمطاعم</p>
+<button onclick="dl.close()">إغلاق</button></dialog>
+<script>
+const D=[
+{t:"مشروبات ساخنة",g:[
+{n:"ساخن",i:"قهوة تركي|30;قهوة فرنساوي|40;كابتشينو|40;نسكافيه باللبن|40;هوت شوكلت|40;سحلب|40;نسكافيه سادة|25;آيس كوفي|45;شاي باللبن|30"},
+{n:"أعشاب ومشروبات الشاي",i:"شاي فتلة|20;ينسون|20;نعناع|20;قرفة|20;زنجبيل|20;كركديه|20;حلبة|20"},
+{n:"مياه ومشروبات أخرى",i:"بيبسي|30;مياه كبيرة|15;مياه صغيرة|10;إندومي كبير|20"}]},
+{t:"عصير فريش",g:[
+{n:"فريشات",l:1,i:"برتقال|45|30;جوافة|55|40;كانتلوب|55|40;بطيخ|55|40;فراولة|55|40;رمان|55|40;تين شوكي|55|40;بطيخ أصفر|55|40;عنب|55|40;تفاح|55|40;خوخ|55|40;برقوق|55|40;موز|55|40;بلح باللبن|55|40;كيوي|65|50;أناناس|90|70"},
+{n:"مانجو",l:1,i:"مانجو|65|45;مانجو + موز|75|55;مانجو + تفاح|75|55;مانجو هاواي|75|55;مانجو + أناناس|75|60;مانجو شرائح|75|55;مانجو خوخ|75|55"},
+{n:"شرقيات",l:1,i:"سوبيا|40|25;تمر هندي|25|20;عناب|25|20;سكلانس تمر + سوبيا|30|20;ليمون|45|30;ليمون نعناع أو لبن|50|40"},
+{n:"منشطات",l:1,i:"أفوكادو|100|80;أفوكادو بالعسل|100|85;أفوكادو زبادي وعسل|105|90;أفوكادو بالكاجو|130|125;أفوكادو بالمكسرات|140|125;أفوكادو فروت|110|90|فاكهة من اختيارك"},
+{n:"جرانيتا",l:1,d:"أبرد حاجة في الدنيا ❄",i:"برتقال|65|55;مانجو|65|55;فراولة|65|55;بطيخ|65|55;ليمون|65|55;ليمون نعناع|65|55"},
+{n:"رضعات",l:1,i:"رضعة الأسد|70|55|سوبيا · آيس كريم فانيليا;رضعة القرد|70|55|سوبيا · آيس كريم فراولة;رضعة الفيل|70|55|سوبيا · آيس كريم شوكولاتة;رضعة النمر|70|55|سوبيا · آيس كريم مانجو;رضعة الحوت|70|55|سوبيا · آيس كريم كانتلوب;رضعة الغزال|70|55|سوبيا · آيس كريم بطيخ;لبن العصفور|70|55|سوبيا · آيس كريم · موز"},
+{n:"موخيتو",d:"كل الأصناف 45 جنيه",i:"موخيتو نعناع|45;موخيتو فراولة|45;موخيتو توت|45;موخيتو مانجو|45;موخيتو أناناس|45;موخيتو خوخ|45;موخيتو بطيخ|45;موخيتو كيوي|45;موخيتو توت أزرق|45;موخيتو كولا|45"}]},
+{t:"كوكتيلات وشكولاتات",g:[
+{n:"كوكتيلات",l:1,i:"كوكتيل خلاط|50|40;صاروخ|70|55|أناناس · موز · مانجو · آيس;فيفا|70|55|بلح · موز · لبن · آيس;طاقة|70|55|بلح · سوداني · بندق · آيس;بطوط|70|55|فراولة · موز · آيس;فاخر|70|55|بلح · كيوي · لبن;شبح|70|55|تفاح · بلح · كيوي · لبن;أبو تريكة|70|55|فراولة · أناناس · آيس;همر|70|55|أفوكادو · كيوي · تفاح;الأصفهاني|70|55|مانجو · زبادي · آيس;كثافة|70|55|مانجو · موز · آيس;جوجل|70|55|أناناس · مانجو · آيس;فيتامين سي|70|55|برتقال · ليمون · جوافة · عسل;أورنج بيتش|70|55|برتقال · خوخ;كيوي + أناناس + ليمون|70|55;نص ضربة|70|55|فواكه نصف ضربة;هافانا|70|55|أناناس · تفاح · برتقال;هاف ميكس|75|60|كيوي · أفوكادو · عسل;أكشن|70|55|خوخ · موز · أناناس;باشون|70|55|خوخ · أناناس · زبادي · آيس"},
+{n:"ميلك شيك",l:1,i:"مانجو أو فراولة|70|55;فانيليا أو شيكولاتة|70|55;توت أزرق أو زبادي توت|70|55;لوتس أو أوريو|70|55"},
+{n:"فروزن شيك",l:1,i:"موكا|65|50|آيس كريم · نسكافيه;سترونج فرابتشينو|65|50|دبل نسكافيه · لبن · كريمة · سكر · آيس;فروزن نوتيلا|65|50|نوتيلا · نسكافيه · لبن · كريمة · سكر;فريسكاتو|65|50|آيس كريم · كراميل"},
+{n:"زبادو",l:1,i:"زبادو لبن|60|40;زبادو عسل|70|50;زبادو مكس فواكه|70|50;زبادو فواكه قطع|75|55"},
+{n:"عالم الشيكولاتة",d:"كل الأصناف 65 جنيه",i:"مورو|65;كيت كات|65;كاديبري|65;توينكيز|65;فلوتس|65;كيندر|65;تويكس|65;سنيكرز|65;هوهوز|65;أوريو|65;بوينو|65;جالاكسي|65"}]},
+{t:"حلويات",g:[
+{n:"تشيز كيك وكيك",i:"تشيز كيك|45;كب كيك شوكولاتة|40;كب كيك صغير|30;مولتن كيك|60;ديباسيتو ميكس|60;سويس رول|60;قشطوطة|60;براونيز|60;هبا|45;كاب مانجو|30|55|الصغير 30 · الكبير 55"},
+{n:"وافل وبان كيك",d:"الإضافات: كراميل · شوكولاتة · لوتس · آيس كريم · فاكهة (حسب اختيارك) · بسكوت",i:"وافل|60;بان كيك (10 قطع)|55"},
+{n:"فروت سلاد",i:"فروت سلاد كوب|30;فروت سلاد|50;فروت آيس|80;فيستيفال|100|0|فواكه · مكسرات;القنبلة|60|0|فواكه · أرز بلبن · قشطة"},
+{n:"طواجن وأرز باللبن",i:"طاجن السلطان|65;طاجن أرز باللبن بالنوتيلا|60;طاجن أرز باللبن باللوتس|60;طاجن أرز باللبن بالمكسرات|70;ديناميت|100|0|بسبوسة · كنافة · مكسرات · أرز باللبن;أرز باللبن آيس كريم|80|0|موز · آيس كريم;أرز باللبن بالمكسرات|100|0|موز · آيس كريم · مكسرات"},
+{n:"آيس كريم",d:"النكهات: مانجو · فراولة · شوكولاتة · فانيليا · توت · زبادي توت · لوتس · أوريو",i:"1 بولة|20;2 بولة|35;3 بولة|45;فتة آيس كريم|60;كونو آيس كريم|20"}]}];
+const K=["hot","juice","cocktails","desserts"],IC=["☕","🍹","🥤","🍰"];
+const KV=["var(--red)","var(--navy)","var(--grn)","var(--yel)"],KC=["var(--on)","var(--on)","var(--on)","var(--yon)"];
+const m=document.getElementById('m'),dl=document.getElementById('dl');
+const E=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function home(){
+ m.innerHTML=`<div class="hero"><h1>مستر فروت</h1><p>البوابة الملكية للعصائر الطبيعية</p><small>Fresh Juices &amp; Ice Cream</small></div>
+ <div class="grid">${D.map((s,k)=>`<button class="cat c${k}" onclick="location.hash='${K[k]}'"><span>${IC[k]}</span>${s.t}</button>`).join('')}</div>
+ <button class="tl" onclick="dl.showModal()">💬 تواصل معنا</button>
+ <p class="addr">269 ش الهرم، كايرو مول</p>`}
+function cat(k){
+ m.innerHTML=`<div class="bar" style="--k:${KV[k]};--kc:${KC[k]}"><button onclick="location.hash='home'">القائمة الرئيسية ›</button><h2>${D[k].t}</h2></div><div class="view" style="--k:${KV[k]}">`+
+ D[k].g.map((g,gi)=>{
+  const rows=g.i.split(';').map(r=>{const[a,p,q,d]=r.split('|');
+   const pr=(q&&q!='0')&&g.l?`<i>${p}</i><i>${q}</i>`:`<i>${p}</i>`;
+   const ds=d||(q&&!g.l&&q!='0'?q:'');
+   return`<div class="it"><div><b>${E(a)}</b>${ds?`<small>${E(ds)}</small>`:''}</div><span class="p">${pr}</span></div>`}).join('');
+  return`<details${gi==0?' open':''}><summary>${g.n}</summary>${g.d?`<p class="note">${E(g.d)}</p>`:''}${g.l?'<div class="leg"><span>كبير</span><span>صغير</span></div>':''}${rows}</details>`}).join('')+'</div>'}
+function route(){const k=K.indexOf(location.hash.slice(1));k<0?home():cat(k);scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
